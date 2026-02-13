@@ -12,3 +12,24 @@ C:\Users\vitas\OneDrive\Рабочий стол\МБУК РЦК\VS code\obj\Debu
 C:\Users\vitas\OneDrive\Рабочий стол\МБУК РЦК\VS code\obj\Debug\net9.0\VS code.pdb
 C:\Users\vitas\OneDrive\Рабочий стол\МБУК РЦК\VS code\obj\Debug\net9.0\VS code.genruntimeconfig.cache
 C:\Users\vitas\OneDrive\Рабочий стол\МБУК РЦК\VS code\obj\Debug\net9.0\ref\VS code.dll
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\bin\Debug\net9.0\VS code.exe
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\bin\Debug\net9.0\VS code.deps.json
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\bin\Debug\net9.0\VS code.runtimeconfig.json
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\bin\Debug\net9.0\VS code.dll
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\bin\Debug\net9.0\VS code.pdb
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\bin\Debug\net9.0\Dapper.dll
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\bin\Debug\net9.0\Npgsql.dll
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\obj\Debug\net9.0\VS code.csproj.AssemblyReference.cache
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\obj\Debug\net9.0\VS code.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\obj\Debug\net9.0\VS code.AssemblyInfoInputs.cache
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\obj\Debug\net9.0\VS code.AssemblyInfo.cs
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\obj\Debug\net9.0\VS code.csproj.CoreCompileInputs.cache
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\obj\Debug\net9.0\VS code.sourcelink.json
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\obj\Debug\net9.0\VS code.csproj.Up2Date
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\obj\Debug\net9.0\VS code.dll
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\obj\Debug\net9.0\refint\VS code.dll
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\obj\Debug\net9.0\VS code.pdb
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\obj\Debug\net9.0\VS code.genruntimeconfig.cache
+C:\Users\Ramwsh\Desktop\BD_Workplaces\BD\obj\Debug\net9.0\ref\VS code.dll
