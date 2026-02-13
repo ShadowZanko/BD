@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "2hFgZm/DMkU=",
+  "dgSpecHash": "kHDmZRinFXk=",
   "success": true,
-  "projectFilePath": "C:\\Users\\vitas\\OneDrive\\Рабочий стол\\МБУК РЦК\\VS code\\VS code.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\Ramwsh\\Desktop\\BD_Workplaces\\BD\\VS code.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ramwsh\\.nuget\\packages\\dapper\\2.1.66\\dapper.2.1.66.nupkg.sha512",
+    "C:\\Users\\Ramwsh\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.0\\microsoft.extensions.dependencyinjection.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\Ramwsh\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.0\\microsoft.extensions.logging.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\Ramwsh\\.nuget\\packages\\npgsql\\10.0.1\\npgsql.10.0.1.nupkg.sha512"
+  ],
   "logs": []
 }

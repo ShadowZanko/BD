@@ -1,0 +1,17 @@
+
+services:
+  db:
+    image: pgvector/pgvector:0.8.1-pg18-trixie
+    container_name: pgvector
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: mydatabase
+      PGPORT: 5435
+    ports:
+      - "5535:5435"
+    volumes:
+      - pgdata:/var/lib/postgresql
+
+volumes:
+  pgdata:
